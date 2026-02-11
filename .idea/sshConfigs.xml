@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SshConfigs">
+    <configs>
+      <sshConfig authType="PASSWORD" host="ss7049l.cs.cityu.edu.hk" id="2998f18c-6dd4-4ea4-8820-4966cb825b67" port="22" nameFormat="DESCRIPTIVE" username="lzd" useOpenSSHConfig="true" />
+    </configs>
+  </component>
+</project>
